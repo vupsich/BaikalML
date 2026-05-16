@@ -2,15 +2,12 @@ import os
 
 # ===== НАСТРОЙКИ =====
 RUN_PARSER = False   # ставьте True, если хотите качать данные, подключать CLIP и т.д.
-RUN_CLEANER = False
-RUN_FLATTEN = False
-RUN_ANALYSIS = False
-RUN_SPLIT = False
-RUN_TRAIN = True # так как ваша задача как студентов - протестировать другие модели - работает только train,
-                 # т.к. датасет (папка dataset) уже сформирован предыдущими этапами.
-                 # Но исходный (грязный) датасет есть (папка objects), можете проделать все предыдущие этапы
-                 # и вы получите ту же папку dataset. Парсер включать не нужно никогда, данных достаточно
-
+RUN_CLEANER = True
+RUN_FLATTEN = True
+RUN_ANALYSIS = True
+RUN_SPLIT = True
+RUN_TRAIN = True
+# Парсер включать не нужно никогда, данных достаточно
 print("\n===== PIPELINE START =====\n")
 
 
