@@ -1,0 +1,9 @@
+.venv/
+dataset/
+objects/
+objects_edit/
+objects_cleaned/
+objects_trash/
+__pycache__/
+*.pth
+.idea
